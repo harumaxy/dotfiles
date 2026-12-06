@@ -2,7 +2,7 @@
 /opt/homebrew/bin/brew shellenv | source
 set -gx HOMEBREW_NO_REQUIRE_TAP_TRUST 1
 
-set -gx EDITOR "zed --wait"
+set -gx EDITOR fresh
 
 abbr -a ww wakeonlan 04:7C:16:4A:EB:C4
 
