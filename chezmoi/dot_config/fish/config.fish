@@ -60,8 +60,11 @@ end
 
 
 # claude code を --dangerously-skip-permissions で最大スループットを得る
+abbr -a claude "ollama launch claude --model deepseek-v4.1-flash:cloud"
 abbr -a claude-yolo "claude --dangerously-skip-permissions"
 abbr -a ccd "claude --dangerously-skip-permissions"
+abbr -a ollama-claude "ollama launch claude --model deepseek-v4.1-flash:cloud"
+abbr -a oc "ollama launch claude --model deepseek-v4.1-flash:cloud"
 
 # 全ディスプレイ (内蔵含む) の輝度を一括設定 (例: bright 50)
 function bright -d "全ディスプレイ輝度一括設定"
