@@ -27,6 +27,8 @@ brew "zoxide"
 brew "cloudflared"
 brew "tmux"
 brew "direnv"
+brew "starship"
+brew "git-delta"
 brew "mise"
 
 # --- CLI (旧 homebrew.nix brews) ---

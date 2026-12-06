@@ -25,8 +25,6 @@ end
 
 abbr -a nbr $EDITOR $NB_DIR
 abbr -a dotfiles $EDITOR ~/ghq/github.com/harumaxy/dotfiles
-set -g theme_nerd_fonts yes
-set -g theme_newline_cursor "yes"
 
 function qcd
     switch $argv[1]
@@ -56,6 +54,7 @@ if status is-interactive
     git gtr init fish | source
     mise activate fish | source
     direnv hook fish | source
+    starship init fish | source
 end
 
 
@@ -86,9 +85,6 @@ end
 function update-all
     brew update; and brew upgrade; and chezmoi apply
 end
-
-# bobthefish の右プロンプトを無効化
-function fish_right_prompt; end
 
 # 試用中の設定 (git 管理外)。最後に読むので、上の定義を上書きできる
 set -l local_config $HOME/.config/fish/config.local.fish
