@@ -21,3 +21,5 @@
 	line-numbers = true
 [merge]
 	conflictStyle = zdiff3
+[gtr "editor"]
+	default = fresh
