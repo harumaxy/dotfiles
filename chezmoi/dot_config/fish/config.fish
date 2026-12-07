@@ -59,8 +59,7 @@ if status is-interactive
 end
 
 
-# claude code を --dangerously-skip-permissions で最大スループットを得る
-abbr -a claude "ollama launch claude --model deepseek-v4.1-flash:cloud"
+# claude-yolo / ccd: 素の claude を --dangerously-skip-permissions で起動
 abbr -a claude-yolo "claude --dangerously-skip-permissions"
 abbr -a ccd "claude --dangerously-skip-permissions"
 abbr -a ollama-claude "ollama launch claude --model deepseek-v4.1-flash:cloud"
