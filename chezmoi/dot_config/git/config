@@ -23,3 +23,10 @@
 	conflictStyle = zdiff3
 [gtr "editor"]
 	default = fresh
+# gh を認証ヘルパーにする (`gh auth setup-git` 相当。旧 home-manager の programs.gh がやっていた)
+[credential "https://github.com"]
+	helper =
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !/opt/homebrew/bin/gh auth git-credential
