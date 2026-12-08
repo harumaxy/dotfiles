@@ -3,6 +3,7 @@ tap "dzirtusss/tap"
 tap "deskflow/tap"
 tap "coderabbitai/tap"
 tap "stablyai/orca"
+tap "gammons/tap"
 
 # --- CLI (旧 home-manager home.packages) ---
 brew "fish"
@@ -119,3 +120,4 @@ cask "nani"
 cask "gcloud-cli" # gws auth setup が要求
 cask "ngrok"
 cask "stablyai/orca/orca" # Orca IDE (cask の orca は plotly 版なので別物)
+cask "gammons/tap/slk" # Slack TUI クライアント
