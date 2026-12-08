@@ -4,6 +4,7 @@ set -gx HOMEBREW_NO_REQUIRE_TAP_TRUST 1
 
 set -gx EDITOR fresh
 abbr -a code fresh  # VSCode 封印、fresh で開く
+abbr -a lg lazygit
 
 abbr -a ww wakeonlan 04:7C:16:4A:EB:C4
 
